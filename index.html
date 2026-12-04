@@ -198,6 +198,17 @@
 @media(max-width:800px){#sponsors .partner-grid{grid-template-columns:1fr}}
 @media(max-width:500px){#people .judge-feature{flex-direction:column}}
 .home-reg-actions{display:flex;flex-direction:column;align-items:flex-start;gap:12px}.home-reg-actions .btn{white-space:nowrap}
+
+/* V29: All newsletter issues appear in a compact, equal-weight archive grid. */
+#newsletter .newsletter-archive-title{margin:30px 0 4px;font-size:1.5rem}
+#newsletter .newsletter-archive-intro{margin:0;color:var(--muted)}
+#newsletter .newsletter-archive-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:22px 0 30px;align-items:stretch}
+#newsletter .newsletter-archive-grid .newsletter-issue-card{margin:0;display:flex;min-width:0}
+#newsletter .newsletter-archive-grid .newsletter-issue-heading{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;padding:24px;gap:20px;border-bottom:0;width:100%}
+#newsletter .newsletter-archive-grid .newsletter-issue-heading h3{font-size:1.35rem;line-height:1.25}
+#newsletter .newsletter-archive-grid .newsletter-issue-heading p{margin:6px 0 0;color:var(--muted)}
+#newsletter .newsletter-archive-grid .btn{align-self:flex-start;white-space:nowrap}
+@media(max-width:760px){#newsletter .newsletter-archive-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -283,20 +294,31 @@
     <div class="kicker">Updates from the organizing team</div>
     <h2>Event Newsletter</h2>
     <p class="lead">Stories, progress, and announcements from Build for Illinois 2027.</p>
-    <div class="newsletter-issue-card">
+    <h3 class="newsletter-archive-title">All Issues</h3>
+  <p class="newsletter-archive-intro">Browse every published issue of the Build for Illinois event newsletter, newest first.</p>
+  <div class="newsletter-archive-grid">
+    <article class="newsletter-issue-card">
       <div class="newsletter-issue-heading">
-        <div><span class="newsletter-issue-number">ISSUE 02 · DECEMBER 2026</span><h3>No Idea? No Team? No Code? No Problem.</h3><p>Applications are open! No idea, teammates, coding background, or prior hackathon experience required. Learn how to get started.</p></div>
-        <a class="btn primary" href="newsletters/issue2/" target="_blank" rel="noopener">Open Issue 02 ↗</a>
+        <div>
+          <span class="newsletter-issue-number">ISSUE 02 · DECEMBER 2026</span>
+          <h3>No Idea? No Team? No Code? No Problem.</h3>
+          <p>Applications are open! No idea, teammates, coding background, or prior hackathon experience required. Learn how to get started.</p>
+        </div>
+        <a class="btn primary" href="newsletters/issue2/" target="_blank" rel="noopener">Read Issue 02 ↗</a>
       </div>
-      <iframe class="newsletter-frame" title="Build for Illinois Event Newsletter Issue 02" src="newsletters/issue2/" loading="lazy" scrolling="no"></iframe>
-    </div>
-    <div class="newsletter-issue-card newsletter-archive-card">
+    </article>
+    <article class="newsletter-issue-card">
       <div class="newsletter-issue-heading">
-        <div><span class="newsletter-issue-number">ISSUE 01 · NOVEMBER 2026</span><h3>Welcome Aboard, Builders!</h3><p>Explore the event highlights, mentorship, and what makes Build for Illinois different.</p></div>
-        <a class="btn primary" href="newsletters/issue1/" target="_blank" rel="noopener">Open Issue 01 ↗</a>
+        <div>
+          <span class="newsletter-issue-number">ISSUE 01 · NOVEMBER 2026</span>
+          <h3>Welcome Aboard, Builders!</h3>
+          <p>Explore the event highlights, mentorship, and what makes Build for Illinois different.</p>
+        </div>
+        <a class="btn primary" href="newsletters/issue1/" target="_blank" rel="noopener">Read Issue 01 ↗</a>
       </div>
-    </div>
-    <div class="newsletter-signup"><div><h3>Never miss an update.</h3><p>Get future issues and registration news straight from our official Illinois mailing list.</p></div><a class="btn primary" href="https://lists.illinois.edu/lists/subscribe/build-for-illinois-2027?previous_action=info" target="_blank" rel="noopener noreferrer">Join Our Mailing List ↗</a></div>
+    </article>
+  </div>
+  <div class="newsletter-signup"><div><h3>Never miss an update.</h3><p>Get future issues and registration news straight from our official Illinois mailing list.</p></div><a class="btn primary" href="https://lists.illinois.edu/lists/subscribe/build-for-illinois-2027?previous_action=info" target="_blank" rel="noopener noreferrer">Join Our Mailing List ↗</a></div>
   </div>
 </section>
 </main><footer class="foot"><div class="shell foot-inner"><span>© Build for Illinois 2027 · Co-organized by the School of Information Sciences at the University of Illinois Urbana-Champaign and CESA.</span><a href="mailto:yunhuang@illinois.edu">Contact</a></div></footer>
