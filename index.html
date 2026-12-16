@@ -256,6 +256,15 @@
 .sponsors-submenu a{display:block;padding:11px 14px;border-radius:8px;text-decoration:none;color:var(--navy);font-size:.85rem;font-weight:700;white-space:nowrap}
 .sponsors-submenu a:hover,.sponsors-submenu a:focus-visible,.sponsors-submenu a[aria-current="page"]{background:#fff3e9;color:#d94c00}
 @media(max-width:700px){.sponsors-submenu{min-width:215px}.sponsors-menu-toggle{padding:7px 8px}}
+
+/* V39: nav dropdown must escape nav bounds (legacy overflow:auto clipped it). */
+.site-header,.header-inner,.tabs{overflow:visible!important}
+.tabs{flex-wrap:wrap;justify-content:flex-end;row-gap:0}
+.sponsors-menu{position:relative;z-index:60}
+.sponsors-menu.menu-open{z-index:70}
+.sponsors-submenu{top:100%;z-index:1000;max-width:min(92vw,360px)}
+@media(max-width:1000px){.tabs{justify-content:flex-start}}
+@media(max-width:700px){.sponsors-submenu{left:0;min-width:210px}}
 </style>
 </head>
 <body>
@@ -314,8 +323,16 @@
 <article class="card partner-pending"><div class="role">Partner announcement</div><h3>To Be Announced</h3><p>Pending partner approval to publish.</p></article>
 <article class="card partner-pending"><div class="role">Partner announcement</div><h3>To Be Announced</h3><p>Pending partner approval to publish.</p></article>
 </div>
-<h3 class="section-title">Confirmed Prize Support</h3><div class="grid two"><article class="card"><div class="role">Student Prize Pool · $2,500</div><h3>School of Information Sciences</h3><p>University of Illinois Urbana-Champaign</p><p>Providing confirmed financial support for the planned $2,500 student prize pool. Award details remain subject to event and university requirements.</p></article></div>
-<h3 class="section-title">Event &amp; Programming Support</h3><div class="grid two" style="margin-top:14px"><article class="card"><div class="role">Confirmed Event &amp; Programming Support · $500</div><h3>LAS Office of Inclusive Excellence</h3><p>University of Illinois Urbana-Champaign · College of Liberal Arts &amp; Sciences</p><p>Confirmed $500 in co-sponsorship support toward Build for Illinois 2027 event programming. Administrative transfer arrangements are in progress.</p></article><article class="card"><div class="role">Friday Dinner Support · In-Kind Partner</div><div style="margin:6px 0 12px"><img alt="Northern Cuisine logo" src="images/northern_cuisine.webp" style="max-width:210px;width:100%;height:auto;display:block"/></div><h3>Northern Cuisine (北味轩)</h3><p>A CESA favorite for Chinese cuisine in Champaign</p><p>Providing Friday evening meal support for Build for Illinois 2027 and extending a <strong>15% event discount</strong>. We're grateful for Northern Cuisine's support of student builders.</p></article></div><h3 class="section-title">Additional Sponsors</h3><p class="sponsor-empty">Additional supporters will be listed here following confirmation and approval.</p><div class="highlight" style="margin-top:28px"><h3>Become a Sponsor</h3><p>Support student experiences, mentors, volunteers, technical resources, and in-kind event needs. Partnership arrangements can be discussed individually.</p><a class="btn primary" data-go="sponsor-build" href="#sponsor-build">Explore Ways to Support →</a></div></div></section>
+<h3 class="section-title">Confirmed Financial Sponsors</h3>
+<div class="grid two" style="margin-top:14px">
+<article class="card"><div class="role">Student Prize Pool · Confirmed $2,500</div><h3>School of Information Sciences</h3><p>University of Illinois Urbana-Champaign</p><p>Supporting the planned $2,500 student prize pool. Award details remain subject to event and university requirements.</p></article>
+<article class="card"><div class="role">Event &amp; Programming Support · Confirmed $500</div><h3>LAS Office of Inclusive Excellence</h3><p>University of Illinois Urbana-Champaign · College of Liberal Arts &amp; Sciences</p><p>Providing $500 in co-sponsorship support toward event programming. Administrative transfer arrangements are in progress.</p></article>
+</div>
+<h3 class="section-title">In-Kind Event Support</h3>
+<div class="grid two" style="margin-top:14px">
+<article class="card"><div class="role">Friday Dinner Support · In-Kind Partner</div><div style="margin:6px 0 12px"><img alt="Northern Cuisine logo" src="images/northern_cuisine.webp" style="max-width:210px;width:100%;height:auto;display:block"/></div><h3>Northern Cuisine (北味轩)</h3><p>A CESA favorite for Chinese cuisine in Champaign</p><p>Providing Friday evening meal support for Build for Illinois 2027 and extending a <strong>15% event discount</strong>. We're grateful for Northern Cuisine's support of student builders.</p></article>
+</div>
+<div class="highlight" style="margin-top:28px"><h3>Become a Sponsor</h3><p>Support student experiences, mentors, volunteers, technical resources, and in-kind event needs. Partnership arrangements can be discussed individually.</p><a class="btn primary" data-go="sponsor-build" href="#sponsor-build">Explore Ways to Support →</a></div></div></section>
 <section aria-labelledby="tab-sponsor-build" class="panel page" hidden="" id="sponsor-build" role="tabpanel">
 <div class="shell">
 <div class="kicker">Partnership opportunities</div>
