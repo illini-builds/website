@@ -15,6 +15,28 @@ img{max-width:100%;height:auto;display:block;border:0}
 .button{display:inline-block;background:#ff5f05;color:#fff!important;text-decoration:none;border-radius:8px;padding:15px 23px;font:bold 15px Arial,Helvetica,sans-serif}
 .subtle{color:#6c6157}
 @media(max-width:670px){.wrap{margin:0 auto;box-shadow:none}.inner{padding-left:19px!important;padding-right:19px!important}.headline{font-size:31px!important}.subhead{font-size:23px!important}.button{display:block!important;text-align:center;padding:17px 12px!important}}
+
+/* Issue 03 candidate menu: lightweight, mobile-friendly, no external fonts */
+.menu-section{padding:6px 28px 30px}
+.menu-topline{font:700 12px Arial,Helvetica,sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:#a14a1d;margin:0 0 9px}
+.menu-intro{font:16px/1.7 Arial,Helvetica,sans-serif;color:#463d33;margin:0 0 17px}
+.menu-shell{border:1px solid #ecd8c5;border-radius:12px;overflow:hidden;background:#fffdf9}
+.menu-header{background:#13294b;color:#fff;padding:15px 18px}
+.menu-header h2{font:normal 25px/1.2 Georgia,'Times New Roman',serif;color:#fff;margin:0 0 5px}
+.menu-header p{font:13px/1.5 Arial,Helvetica,sans-serif;color:#f4e4d3;margin:0}
+.menu-category{padding:16px 16px 2px}
+.menu-category+.menu-category{border-top:1px solid #eadfce}
+.menu-cat-title{color:#a14a1d;font:700 12px Arial,Helvetica,sans-serif;letter-spacing:1px;text-transform:uppercase;margin:0 0 12px}
+.menu-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:8px;row-gap:7px;list-style:none;margin:0 0 14px;padding:0}
+.menu-grid li{padding:9px 10px;background:#fff4e9;border:1px solid #f1e2d2;border-radius:7px;min-width:0}
+.menu-cn{font:700 15px/1.3 Arial,'Noto Sans CJK SC','Microsoft YaHei',sans-serif;color:#13294b;display:block;margin-bottom:3px}
+.menu-en{font:12px/1.45 Arial,Helvetica,sans-serif;color:#675c53;display:block}
+.menu-note{margin:0;padding:12px 16px 15px;background:#f9f0e7;color:#705f51;font:12px/1.55 Arial,Helvetica,sans-serif}
+.menu-cta{padding:15px 18px 17px;background:#fff7ed;text-align:center;border-top:1px solid #eed9c4}
+.menu-cta strong{display:block;color:#13294b;font-size:17px;line-height:1.5;margin-bottom:5px}
+.menu-cta p{font:14px/1.55 Arial,Helvetica,sans-serif;color:#514235;margin:0 0 10px}
+.menu-link{display:inline-block;background:#ff5f05;border-radius:7px;color:#fff!important;text-decoration:none;padding:11px 16px;font:700 14px Arial,Helvetica,sans-serif}
+@media(max-width:670px){.menu-section{padding:6px 19px 25px}.menu-header h2{font-size:23px}.menu-grid{grid-template-columns:1fr}.menu-grid li{padding:8px 11px}}
 </style>
 </head>
 <body>
@@ -36,9 +58,50 @@ img{max-width:100%;height:auto;display:block;border:0}
 <p style="color:#463d33;font:16px/1.7 Arial,Helvetica,sans-serif;margin:0">The menu isn't finalized yet. And we think the best people to ask are the ones who'll be eating it: <strong>you.</strong></p>
 </div>
 </td></tr>
+<tr><td class="menu-section">
+<p class="menu-topline">You choose · We cook</p>
+<p class="menu-intro">Here are <strong>25 dishes we're considering</strong> for Friday's dinner. Which three would make your dream plate? Take a look, then tell us your favorites!</p>
+<section class="menu-shell" aria-labelledby="menu-title">
+<div class="menu-header"><h2 id="menu-title">The Candidate Menu 🍽️</h2><p>北味轩 · Northern Cuisine · Not the final menu</p></div>
+<div class="menu-category"><h3 class="menu-cat-title">Chicken &amp; Seafood</h3><ul class="menu-grid">
+<li><span class="menu-cn">辣子鸡丁</span><span class="menu-en">Spicy diced chicken</span></li>
+<li><span class="menu-cn">左宗鸡</span><span class="menu-en">General Tso’s chicken</span></li>
+<li><span class="menu-cn">芝麻鸡</span><span class="menu-en">Sesame chicken</span></li>
+<li><span class="menu-cn">大盘鸡</span><span class="menu-en">Big-plate chicken</span></li>
+<li><span class="menu-cn">宫爆鸡丁</span><span class="menu-en">Kung Pao chicken</span></li>
+<li><span class="menu-cn">避风塘大虾</span><span class="menu-en">Typhoon Shelter shrimp</span></li>
+</ul></div>
+<div class="menu-category"><h3 class="menu-cat-title">Beef, Pork &amp; More</h3><ul class="menu-grid">
+<li><span class="menu-cn">蒜香黑椒肉</span><span class="menu-en">Garlic black-pepper stir-fry</span></li>
+<li><span class="menu-cn">蒙古牛</span><span class="menu-en">Mongolian beef</span></li>
+<li><span class="menu-cn">菠萝咕噜肉</span><span class="menu-en">Pineapple sweet-and-sour pork</span></li>
+<li><span class="menu-cn">京酱肉丝</span><span class="menu-en">Peking-style shredded pork</span></li>
+<li><span class="menu-cn">锅包肉</span><span class="menu-en">Crispy sweet-and-sour pork</span></li>
+<li><span class="menu-cn">农家一碗香</span><span class="menu-en">Farmhouse-style stir-fry</span></li>
+<li><span class="menu-cn">尖椒牛舌</span><span class="menu-en">Beef tongue with peppers</span></li>
+<li><span class="menu-cn">小炒黄牛肉</span><span class="menu-en">Stir-fried beef with peppers</span></li>
+<li><span class="menu-cn">干锅肥牛</span><span class="menu-en">Dry-pot sliced beef</span></li>
+<li><span class="menu-cn">鱼香肉丝</span><span class="menu-en">Garlic-sauce shredded pork</span></li>
+</ul></div>
+<div class="menu-category"><h3 class="menu-cat-title">Vegetables &amp; Tofu</h3><ul class="menu-grid">
+<li><span class="menu-cn">麻婆豆腐</span><span class="menu-en">Mapo tofu</span></li>
+<li><span class="menu-cn">干煸四季豆</span><span class="menu-en">Dry-fried green beans</span></li>
+<li><span class="menu-cn">鱼香茄子</span><span class="menu-en">Eggplant in garlic sauce</span></li>
+<li><span class="menu-cn">金沙玉子豆腐</span><span class="menu-en">Salted-egg-yolk egg tofu</span></li>
+<li><span class="menu-cn">干锅台山花菜</span><span class="menu-en">Dry-pot cauliflower</span></li>
+<li><span class="menu-cn">蒜蓉青江菜</span><span class="menu-en">Garlic bok choy</span></li>
+</ul></div>
+<div class="menu-category"><h3 class="menu-cat-title">Snacks &amp; Soup</h3><ul class="menu-grid">
+<li><span class="menu-cn">炸春卷</span><span class="menu-en">Fried spring rolls</span></li>
+<li><span class="menu-cn">炸饺子</span><span class="menu-en">Fried dumplings</span></li>
+<li><span class="menu-cn">什锦疙瘩汤</span><span class="menu-en">Assorted dough-drop soup</span></li>
+</ul></div>
+<p class="menu-note">These are ideas, not confirmed dishes. Some tofu and vegetable dishes may contain meat or other allergens. We’ll confirm options and ingredients before the event.</p>
+<div class="menu-cta"><strong>Which 3 dishes get your vote?</strong><p>Reply with your top picks—or suggest something we missed.</p><a class="menu-link" href="mailto:hm37@illinois.edu?subject=Build%20for%20Illinois%20Dinner%20%E2%80%94%20My%20Top%203%20Dishes&amp;body=My%20top%203%20picks%20are%3A%0A1.%20%0A2.%20%0A3.%20">Email My Top 3 ↗</a></div>
+</section></td></tr>
 <tr><td class="inner" style="padding:5px 28px 24px">
-<h2 class="subhead" style="color:#a14a1d;font:normal 25px/1.3 Georgia,'Times New Roman',serif;margin:0 0 11px">Help Us Pick the Menu</h2>
-<p style="color:#463d33;font:16px/1.75 Arial,Helvetica,sans-serif;margin:0 0 15px">Got a favorite dish? Craving something comforting after winter break? Want more mild or vegetarian options? Tell us what you'd love to see on the table.</p>
+<h2 class="subhead" style="color:#a14a1d;font:normal 25px/1.3 Georgia,'Times New Roman',serif;margin:0 0 11px">More Ideas? Tell Us!</h2>
+<p style="color:#463d33;font:16px/1.75 Arial,Helvetica,sans-serif;margin:0 0 15px">Didn't see your favorite? Want less spice, more plant-based choices, or something else? We're still collecting suggestions before finalizing the order.</p>
 <p style="color:#463d33;font:16px/1.75 Arial,Helvetica,sans-serif;margin:0 0 10px">Send your suggestions to <a href="mailto:hm37@illinois.edu?subject=Build%20for%20Illinois%202027%20Friday%20Dinner%20Menu%20Suggestion" style="font-weight:bold;color:#ab4b1e">hm37@illinois.edu</a>, or leave a comment on <a href="https://www.linkedin.com/company/20316666/" style="font-weight:bold;color:#ab4b1e">CESA's LinkedIn</a>.</p>
 <p style="color:#74675b;font:13px/1.6 Arial,Helvetica,sans-serif;margin:0">For dietary restrictions or allergies, please email us privately rather than posting them publicly. We'll consider suggestions as we finalize arrangements.</p>
 </td></tr>
